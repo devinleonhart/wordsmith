@@ -6,7 +6,7 @@ overrides:
   #   @discordjs/rest wants undici ^6.27.0; @discordjs/ws wants ws ^8.17.0;
   #   @sapphire/shapeshift wants lodash ^4.17.21.
   undici: '^6.29.1'
-  ws: '^8.21.3'
+  ws: '^8.23.0'
   lodash: '^4.18.1'
   # Patched transitive versions in the dev/test toolchain (vitest -> vite tree).
   # Kept within the installed major line so consumers stay compatible;
