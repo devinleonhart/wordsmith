@@ -24,7 +24,7 @@
     "test:watch": "vitest --watch"
   },
   "dependencies": {
-    "discord.js": "^14.28.1",
+    "discord.js": "^14.29.0",
     "fuzzy-dice": "^2.0.0",
     "pokenode-ts": "^5.0.3"
   },
